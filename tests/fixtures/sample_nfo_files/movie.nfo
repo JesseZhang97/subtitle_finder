@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<movie>
+    <title>流浪地球</title>
+    <originaltitle>The Wandering Earth</originaltitle>
+    <year>2019</year>
+    <plot>太阳即将毁灭，人类在地球表面建造出巨大的推进器，寻找新的家园。然而宇宙之路危机四伏，为了拯救地球，拯救人类文明，中国航天员刘培强和数万名救援人员挺身而出，展开争分夺秒的生死之战。</plot>
+    <genre>科幻</genre>
+    <genre>灾难</genre>
+    <genre>冒险</genre>
+    <director>郭帆</director>
+    <rating>7.9</rating>
+    <runtime>125</runtime>
+    <premiered>2019-02-05</premiered>
+    <actor>
+        <name>屈楚萧</name>
+        <role>刘启</role>
+    </actor>
+    <actor>
+        <name>吴京</name>
+        <role>刘培强</role>
+    </actor>
+    <actor>
+        <name>李光洁</name>
+        <role>王磊</role>
+    </actor>
+</movie>

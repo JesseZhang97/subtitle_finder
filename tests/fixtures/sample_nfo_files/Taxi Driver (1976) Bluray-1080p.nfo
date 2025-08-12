@@ -1,0 +1,391 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<movie>
+  <plot><![CDATA[　　特拉维斯从越战中退伍回来后一直在纽约以开出租车为生。战争后的他多少有些失落，加上开出租车目睹了纽约夜幕下的种种罪恶，另他变得愤世嫉俗、痛恨社会。在追求总统候选人帕兰坦竞选办公室的秘书贝西失败后，特拉维斯决定去刺杀帕兰坦以证明自己。在准备刺杀行动的过程中，特拉维斯遇上了被逼卖淫的雏妓艾瑞斯。在企图救艾瑞斯出火坑未果后，特拉维斯手持武器闯进淫窝，将里面的一干人等通通干掉了！本以为即将收到法律的惩罚，然而媒体却将特拉维斯描述成了一个拯救少女的英雄……]]></plot>
+  <outline><![CDATA[On every street in every city, there's a nobody who dreams of being a somebody.]]></outline>
+  <lockdata>false</lockdata>
+  <dateadded>2024-06-10 16:44:50</dateadded>
+  <title>出租车司机</title>
+  <originaltitle>Taxi Driver</originaltitle>
+  <actor>
+    <name>Robert De Niro</name>
+    <role>Travis Bickle</role>
+    <type>Actor</type>
+    <tmdbid>380</tmdbid>
+  </actor>
+  <actor>
+    <name>朱迪·福斯特</name>
+    <role>Iris Steensma</role>
+    <type>Actor</type>
+    <tmdbid>1038</tmdbid>
+  </actor>
+  <actor>
+    <name>斯碧尔·谢波德</name>
+    <role>Betsy</role>
+    <type>Actor</type>
+    <tmdbid>1036</tmdbid>
+  </actor>
+  <actor>
+    <name>Harvey Keitel</name>
+    <role>Matthew "Sport" Higgins</role>
+    <type>Actor</type>
+    <tmdbid>1037</tmdbid>
+  </actor>
+  <actor>
+    <name>彼得·博伊尔</name>
+    <role>Wizard</role>
+    <type>Actor</type>
+    <tmdbid>1039</tmdbid>
+  </actor>
+  <actor>
+    <name>Leonard Harris</name>
+    <role>Senator Charles Palantine</role>
+    <type>Actor</type>
+    <tmdbid>1040</tmdbid>
+  </actor>
+  <actor>
+    <name>Albert Brooks</name>
+    <role>Tom</role>
+    <type>Actor</type>
+    <tmdbid>13</tmdbid>
+  </actor>
+  <actor>
+    <name>Diahnne Déa</name>
+    <role>Concession Girl</role>
+    <type>Actor</type>
+    <tmdbid>1041</tmdbid>
+  </actor>
+  <actor>
+    <name>Frank Adu</name>
+    <role>Angry Black Man</role>
+    <type>Actor</type>
+    <tmdbid>1042</tmdbid>
+  </actor>
+  <actor>
+    <name>Victor Argo</name>
+    <role>Melio</role>
+    <type>Actor</type>
+    <tmdbid>2561</tmdbid>
+  </actor>
+  <actor>
+    <name>Gino Ardito</name>
+    <role>Policeman at Rally</role>
+    <type>Actor</type>
+    <tmdbid>1043</tmdbid>
+  </actor>
+  <actor>
+    <name>Garth Avery</name>
+    <role>Iris' Friend</role>
+    <type>Actor</type>
+    <tmdbid>2340530</tmdbid>
+  </actor>
+  <actor>
+    <name>Harry Cohn</name>
+    <role>Cabbie in Bellmore</role>
+    <type>Actor</type>
+    <tmdbid>2147740</tmdbid>
+  </actor>
+  <actor>
+    <name>Cooper Cunningham</name>
+    <role>Hooker in Cab</role>
+    <type>Actor</type>
+    <tmdbid>1946280</tmdbid>
+  </actor>
+  <actor>
+    <name>Brenda Dickson</name>
+    <role>Soap Opera Woman</role>
+    <type>Actor</type>
+    <tmdbid>101977</tmdbid>
+  </actor>
+  <actor>
+    <name>Harry Fischler</name>
+    <role>Dispatcher</role>
+    <type>Actor</type>
+    <tmdbid>3727638</tmdbid>
+  </actor>
+  <actor>
+    <name>Nat Grant</name>
+    <role>Stick-Up Man</role>
+    <type>Actor</type>
+    <tmdbid>2848152</tmdbid>
+  </actor>
+  <actor>
+    <name>Richard Higgs</name>
+    <role>Tall Secret Service Man</role>
+    <type>Actor</type>
+    <tmdbid>1274408</tmdbid>
+  </actor>
+  <actor>
+    <name>Beau Kayser</name>
+    <role>Soap Opera Man</role>
+    <type>Actor</type>
+    <tmdbid>1221450</tmdbid>
+  </actor>
+  <actor>
+    <name>Victor Magnotta</name>
+    <role>Secret Service Photographer</role>
+    <type>Actor</type>
+    <tmdbid>26874</tmdbid>
+  </actor>
+  <actor>
+    <name>Bob Maroff</name>
+    <role>Mafioso</role>
+    <type>Actor</type>
+    <tmdbid>169093</tmdbid>
+  </actor>
+  <actor>
+    <name>Norman Matlock</name>
+    <role>Charlie T.</role>
+    <type>Actor</type>
+    <tmdbid>84684</tmdbid>
+  </actor>
+  <actor>
+    <name>Bill Minkin</name>
+    <role>Tom's Assistant</role>
+    <type>Actor</type>
+    <tmdbid>1274409</tmdbid>
+  </actor>
+  <actor>
+    <name>Murray Moston</name>
+    <role>Iris' Time Keeper</role>
+    <type>Actor</type>
+    <tmdbid>77255</tmdbid>
+  </actor>
+  <actor>
+    <name>Harry Northup</name>
+    <role>Doughboy</role>
+    <type>Actor</type>
+    <tmdbid>127738</tmdbid>
+  </actor>
+  <actor>
+    <name>Gene Palma</name>
+    <role>Street Drummer</role>
+    <type>Actor</type>
+    <tmdbid>3727640</tmdbid>
+  </actor>
+  <actor>
+    <name>Harlan Cary Poe</name>
+    <role>Campaign Worker</role>
+    <type>Actor</type>
+    <tmdbid>954132</tmdbid>
+  </actor>
+  <actor>
+    <name>Steven Prince</name>
+    <role>Easy Andy, Gun Salesman</role>
+    <type>Actor</type>
+    <tmdbid>76155</tmdbid>
+  </actor>
+  <actor>
+    <name>Peter Savage</name>
+    <role>The John</role>
+    <type>Actor</type>
+    <tmdbid>1422613</tmdbid>
+  </actor>
+  <actor>
+    <name>Martin Scorsese</name>
+    <role>Passenger Watching Silhouette</role>
+    <type>Actor</type>
+    <tmdbid>1032</tmdbid>
+  </actor>
+  <actor>
+    <name>Nicholas Shields</name>
+    <role>Palantine Aide</role>
+    <type>Actor</type>
+    <tmdbid>194066</tmdbid>
+  </actor>
+  <actor>
+    <name>Ralph S. Singleton</name>
+    <role>T.V. Interviewer</role>
+    <type>Actor</type>
+    <tmdbid>18855</tmdbid>
+  </actor>
+  <actor>
+    <name>Joe Spinell</name>
+    <role>Personnel Officer</role>
+    <type>Actor</type>
+    <tmdbid>16525</tmdbid>
+  </actor>
+  <actor>
+    <name>Maria Turner</name>
+    <role>Angry Hooker on Street</role>
+    <type>Actor</type>
+    <tmdbid>3727652</tmdbid>
+  </actor>
+  <actor>
+    <name>Robin Utt</name>
+    <role>Campaign Worker</role>
+    <type>Actor</type>
+    <tmdbid>3727653</tmdbid>
+  </actor>
+  <actor>
+    <name>Tommy Ardolino</name>
+    <role>Boy on Sidewalk (uncredited)</role>
+    <type>Actor</type>
+    <tmdbid>3727656</tmdbid>
+  </actor>
+  <actor>
+    <name>Joseph Bergmann</name>
+    <role>Movie House Patron (uncredited)</role>
+    <type>Actor</type>
+    <tmdbid>1941423</tmdbid>
+  </actor>
+  <actor>
+    <name>Robert P. Cohen</name>
+    <role>Cab Passenger (uncredited)</role>
+    <type>Actor</type>
+    <tmdbid>1565149</tmdbid>
+  </actor>
+  <actor>
+    <name>William Donovan</name>
+    <role>Police Officer (uncredited)</role>
+    <type>Actor</type>
+    <tmdbid>3727661</tmdbid>
+  </actor>
+  <actor>
+    <name>Jean Elliott</name>
+    <role>Clerk at Sam Goody Store (uncredited)</role>
+    <type>Actor</type>
+    <tmdbid>3310349</tmdbid>
+  </actor>
+  <actor>
+    <name>Annie Gagen</name>
+    <role>Campaign Worker (uncredited)</role>
+    <type>Actor</type>
+    <tmdbid>170830</tmdbid>
+  </actor>
+  <actor>
+    <name>Trent Gough</name>
+    <role>Political Rally Attendee (uncredited)</role>
+    <type>Actor</type>
+    <tmdbid>1766535</tmdbid>
+  </actor>
+  <actor>
+    <name>Carson Grant</name>
+    <role>Political Rally Attendee (uncredited)</role>
+    <type>Actor</type>
+    <tmdbid>71813</tmdbid>
+  </actor>
+  <actor>
+    <name>Mary-Pat Green</name>
+    <role>Campaign Aide (uncredited)</role>
+    <type>Actor</type>
+    <tmdbid>1213088</tmdbid>
+  </actor>
+  <actor>
+    <name>Robert John Keiber</name>
+    <role>Political Rally Attendee (uncredited)</role>
+    <type>Actor</type>
+    <tmdbid>2059518</tmdbid>
+  </actor>
+  <actor>
+    <name>James Mapes</name>
+    <role>CIA Agent (uncredited)</role>
+    <type>Actor</type>
+    <tmdbid>2304629</tmdbid>
+  </actor>
+  <actor>
+    <name>Debbi Morgan</name>
+    <role>Girl at Columbus Circle (uncredited)</role>
+    <type>Actor</type>
+    <tmdbid>88161</tmdbid>
+  </actor>
+  <actor>
+    <name>David Nichols</name>
+    <role>Political Rally Attendee (uncredited)</role>
+    <type>Actor</type>
+    <tmdbid>1521767</tmdbid>
+  </actor>
+  <actor>
+    <name>Antone Pagán</name>
+    <role>Boy on Sidewalk (uncredited)</role>
+    <type>Actor</type>
+    <tmdbid>4204</tmdbid>
+  </actor>
+  <actor>
+    <name>Billie Perkins</name>
+    <role>Iris' Friend (uncredited)</role>
+    <type>Actor</type>
+    <tmdbid>2590628</tmdbid>
+  </actor>
+  <actor>
+    <name>Michael Phillips</name>
+    <role>Political Rally Attendee (uncredited)</role>
+    <type>Actor</type>
+    <tmdbid>12433</tmdbid>
+  </actor>
+  <actor>
+    <name>Frankie Verroca</name>
+    <role>Campaign Worker (uncredited)</role>
+    <type>Actor</type>
+    <tmdbid>1791223</tmdbid>
+  </actor>
+  <director tmdbid="1032">Martin Scorsese</director>
+  <trailer>plugin://plugin.video.youtube/?action=play_video&amp;videoid=UUxD4-dEzn0</trailer>
+  <trailer>plugin://plugin.video.youtube/?action=play_video&amp;videoid=S7ORyD-e7-0</trailer>
+  <rating>8.2</rating>
+  <year>1976</year>
+  <sorttitle>出租车司机</sorttitle>
+  <mpaa>R</mpaa>
+  <imdbid>tt0075314</imdbid>
+  <tmdbid>103</tmdbid>
+  <premiered>1976-02-09</premiered>
+  <releasedate>1976-02-09</releasedate>
+  <criticrating>89</criticrating>
+  <runtime>114</runtime>
+  <tagline>On every street in every city, there's a nobody who dreams of being a somebody.</tagline>
+  <country>United States of America</country>
+  <genre>犯罪</genre>
+  <genre>剧情</genre>
+  <studio>Italo/Judeo Productions</studio>
+  <studio>Bill/Phillips</studio>
+  <studio>Columbia Pictures</studio>
+  <uniqueid type="tmdb">103</uniqueid>
+  <uniqueid type="imdb">tt0075314</uniqueid>
+  <id>tt0075314</id>
+  <fileinfo>
+    <streamdetails>
+      <video>
+        <codec>h264</codec>
+        <micodec>h264</micodec>
+        <bitrate>2149913</bitrate>
+        <width>1920</width>
+        <height>1040</height>
+        <aspect>24:13</aspect>
+        <aspectratio>24:13</aspectratio>
+        <framerate>23.976025</framerate>
+        <language>und</language>
+        <scantype>progressive</scantype>
+        <default>True</default>
+        <forced>False</forced>
+        <duration>113</duration>
+        <durationinseconds>6827</durationinseconds>
+      </video>
+      <audio>
+        <codec>aac</codec>
+        <micodec>aac</micodec>
+        <bitrate>112507</bitrate>
+        <language>und</language>
+        <scantype>progressive</scantype>
+        <channels>2</channels>
+        <samplingrate>48000</samplingrate>
+        <default>True</default>
+        <forced>False</forced>
+      </audio>
+      <subtitle>
+        <codec>srt</codec>
+        <micodec>srt</micodec>
+        <language>chinese(简英,xunlei)</language>
+        <scantype>progressive</scantype>
+        <default>True</default>
+        <forced>False</forced>
+      </subtitle>
+      <subtitle>
+        <codec>srt</codec>
+        <micodec>srt</micodec>
+        <language>chinese(简,shooter)</language>
+        <scantype>progressive</scantype>
+        <default>False</default>
+        <forced>False</forced>
+      </subtitle>
+    </streamdetails>
+  </fileinfo>
+</movie>
